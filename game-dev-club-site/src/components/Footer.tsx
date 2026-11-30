@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Instagram, Github, Coffee } from "lucide-react"; // Coffee 아이콘 추가
 // import NaverCafeIcon from "./icons/NaverCafeIcon"; // NaverCafeIcon 임포트 제거
 
@@ -26,6 +27,10 @@ const Footer = () => {
       </div>
       <p className="text-center text-gray-500 text-sm mt-4">
         © {new Date().getFullYear()} EDGE. All Rights Reserved.
+        <span className="mx-2 text-gray-600">·</span>
+        <Link href="/rules" className="hover:text-brand-green transition-colors">
+          회칙
+        </Link>
       </p>
     </footer>
   );
