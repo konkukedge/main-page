@@ -31,6 +31,10 @@ const Footer = () => {
         <Link href="/rules" className="hover:text-brand-green transition-colors">
           회칙
         </Link>
+        <span className="mx-2 text-gray-600">·</span>
+        <Link href="/membership" className="hover:text-brand-green transition-colors">
+          회원 조회
+        </Link>
       </p>
     </footer>
   );
